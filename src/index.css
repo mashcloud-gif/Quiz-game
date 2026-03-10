@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-military-dark: #1a1a1a;
+  --color-military-olive: #4b5320;
+  --color-military-olive-light: #6b7340;
+  --color-military-gold: #c8b888;
+  --color-military-text: #e0d8c8;
+  --color-military-muted: #8a8060;
+  --color-military-card: rgba(37, 34, 24, 0.85);
+  --color-military-card-border: #3a3520;
+}
+
+body {
+  margin: 0;
+  background: #1a1a1a;
+  color: #e0d8c8;
+  font-family: Georgia, 'Times New Roman', serif;
+}
